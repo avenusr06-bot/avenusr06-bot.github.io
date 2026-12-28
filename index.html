@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Deric Lee, product manager and AI builder. I design websites, build tools with AI and explore medal design.">
+  <link rel="canonical" href="https://avenusr06-bot.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://avenusr06-bot.github.io/">
+  <meta property="og:title" content="Deric Lee — Product Manager &amp; AI Builder">
+  <meta property="og:description" content="I build websites and tools with AI and turn landscapes into medals. Explore my work and the decisions behind it.">
+  <meta property="og:image" content="https://avenusr06-bot.github.io/assets/deric-brand/portrait.jpg">
+  <meta property="og:image:alt" content="Deric Lee’s illustrated black visor in profile">
+  <meta name="twitter:card" content="summary">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; font-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Deric Lee — Product Manager &amp; AI Builder</title>
+  <link rel="icon" href="assets/deric-brand/portrait.jpg">
+  <link rel="preload" as="font" type="font/ttf" crossorigin href="assets/fonts/dmsans.ttf">
+  <link rel="preload" as="image" href="assets/deric-brand/portrait-ink.png">
+  <link rel="stylesheet" href="design.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="dl" viewBox="0 0 68 36"><path fill="currentColor" fill-rule="evenodd" d="M1 2h16a16 16 0 1 1 0 32H1V13h9v13h6.6a8 8 0 1 0 0-16H1ZM36 2h9v24h12v8H36Z"/><circle cx="63" cy="30" r="4.3" fill="var(--red)"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ext" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6.5 6H18v11.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6m-6 0 6-6M10 20H4v-6m6 0-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+    <symbol id="flip" viewBox="0 0 24 24"><path d="M20 9a8.5 8.5 0 1 0-.1 6M20 4v5h-5M10.6 8.4l3.1 7.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="gridicon" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" fill="currentColor"/></symbol>
+    <symbol id="listicon" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2c2.6 0 3.5-1.6 5-3.6M14 9.5C15.2 7.5 16 6 18 6h3m-3-3 3 3-3 3" stroke-width="1.75" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <a class="skip" href="#work" data-zh="跳到作品">Skip to work</a>
+  <header id="mast">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Deric Lee"><svg aria-hidden="true"><use href="#dl"/></svg></a>
+      <nav aria-label="Navigation">
+        <a href="#home" aria-current="location" data-zh="首页">Home</a>
+        <a href="#work" data-zh="作品">Work</a>
+        <a href="#about" data-zh="关于">About</a>
+      </nav>
+      <button class="lang" aria-label="切换到中文" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.2" ry="9.25"/><path d="M3 12h18"/></svg>
+        <span>EN</span><i>/</i><span lang="zh-CN">中</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="my-name">
+      <div class="wrap first">
+        <div class="portrait">
+          <img width="1254" height="1254" src="assets/deric-brand/portrait-ink.png" alt="Deric’s avatar in profile, a black visor against a vermilion sun." fetchpriority="high" draggable="false">
+          <button class="flip" type="button" aria-expanded="false" aria-controls="wishes">
+            <svg aria-hidden="true"><use href="#flip"/></svg><span data-zh="看我许过的愿">See my wishes</span>
+          </button>
+        </div>
+        <div class="lead">
+          <p class="eyebrow"><b></b><span data-zh="产品经理">Product Manager</span><i>/</i><span data-zh="AI 创作者">AI Builder</span></p>
+          <h1 id="my-name">Deric Lee<span class="period">.</span></h1>
+          <p class="intro"><span data-zh="我用 AI 做网站和协作工具，">I build sites and tools with AI.</span><br><span data-zh="也把山海装进一枚徽章。">I turn landscapes into medals.</span></p>
+          <div class="cta">
+            <a class="button" href="#work"><span data-zh="看看作品">View work</span><svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="outlink" href="#about"><span data-zh="关于我">About me</span><svg class="turn" aria-hidden="true"><use href="#ext"/></svg></a>
+          </div>
+        </div>
+        <div id="wishes" hidden>
+          <div class="wish-copy">
+            <div class="wish-byline"><img width="42" height="42" src="assets/deric-brand/portrait.jpg" alt="">
+              <div><strong data-zh="Deric Lee · 产品经理">Deric Lee · Product manager</strong><span data-zh="我负责许愿，也负责把它做出来。">I make a wish. Then I build it.</span></div>
+            </div>
+            <div class="wish-change" aria-live="polite" aria-atomic="true">
+              <h1 id="wish-heading"></h1>
+              <p id="wish-answer"></p>
+            </div>
+            <div id="wish-picker" role="group" aria-label="Wishes"></div>
+            <div class="wish-actions">
+              <button class="button" id="another" type="button"><span data-zh="换个愿望">Next wish</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              <button class="back-home" type="button"><svg aria-hidden="true"><use href="#flip"/></svg><span data-zh="回到肖像">Back to portrait</span></button>
+            </div>
+          </div>
+          <div class="wish-result">
+            <button id="wish-art" type="button" aria-haspopup="dialog">
+              <img width="1800" height="1200" id="wish-frame" alt="">
+              <span class="view-mark"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+            </button>
+            <div class="wish-source"><span class="wish-info"></span><span class="wish-progress"></span></div>
+          </div>
+        </div>
+        <div class="hero-base">
+          <a href="#work" class="scroll micro"><svg class="down" aria-hidden="true"><use href="#arrow"/></svg><span data-zh="下滑看作品">Scroll to explore</span></a>
+          <button type="button" class="sound micro" aria-pressed="false"><span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="sound-text">Sound off</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="section wrap" aria-labelledby="work-name">
+      <div class="work-header">
+        <h2 id="work-name"><span data-zh="精选作品">Selected work</span><span class="period">.</span><sup>09</sup></h2>
+        <button class="surprise" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#shuffle"/></svg><span data-zh="随机看一件">Surprise me</span></button>
+      </div>
+      <div class="work-tools">
+        <div class="filters" role="group" aria-label="Categories"></div>
+        <div class="layouts" role="group" aria-label="Layout">
+          <button type="button" aria-label="Gallery" aria-pressed="true" class="grid-btn"><svg aria-hidden="true"><use href="#gridicon"/></svg></button>
+          <button type="button" aria-label="List" aria-pressed="false" class="list-btn"><svg aria-hidden="true"><use href="#listicon"/></svg></button>
+        </div>
+      </div>
+      <div class="sr" role="status" id="count"></div>
+      <article id="studio" aria-labelledby="studio-name">
+        <div class="studio-copy">
+          <div class="piece-meta"><span>01</span><i></i><span data-zh="工作工具 · 交互示例">Work tools · Interactive study</span></div>
+          <h3 id="studio-name" data-zh="商品尺寸标注">Dimension Studio</h3>
+          <p class="tagline" data-zh="标一次尺寸，做出两套商品图。">Measure once. Publish in two units.</p>
+          <div class="steps" role="group" aria-label="How I work">
+            <button type="button" aria-pressed="true" aria-controls="method-text"><span data-zh="发现问题">Problem</span></button>
+            <button type="button" aria-pressed="false" aria-controls="method-text"><span data-zh="做原型">Prototype</span></button>
+            <button type="button" aria-pressed="false" aria-controls="method-text"><span data-zh="验证结果">Check</span></button>
+          </div>
+          <p id="method-text" aria-live="polite"></p>
+          <button class="see-frames" type="button" aria-haspopup="dialog"><span data-zh="查看两张设计图">View both screens</span><svg aria-hidden="true"><use href="#ext"/></svg></button>
+        </div>
+        <div class="study-art">
+          <div id="measurement" lang="en">
+            <img src="assets/collection/measure.webp" alt="A stand-up pouch on a vermilion measuring dial" width="1800" height="1200">
+            <svg class="gauge" viewBox="0 0 1200 800" aria-hidden="true">
+              <defs>
+                <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="6" fill="#191613"/></pattern>
+              </defs>
+              <g class="sample-sun">
+                <circle cx="600" cy="403" r="89" fill="#f84521"/>
+                <path d="M491 407h218a109 109 0 0 1-218 0Z" fill="url(#hatch)"/>
+                <path d="m490 411 55-34 23 9 32-26 22 12 17-9 73 48z" fill="#191613"/>
+                <text x="600" y="547" font-size="20" letter-spacing="6">DL STUDIO</text>
+              </g>
+              <g fill="none" stroke="#1f1916" stroke-width="2.5">
+                <path d="M412 147V74m366 73V74M412 87h366M427 120h-80m98 560h-98M362 120v560"/>
+                <g fill="#fff9eb"><circle cx="412" cy="87" r="7"/><circle cx="778" cy="87" r="7"/><circle cx="362" cy="120" r="7"/><circle cx="362" cy="680" r="7"/></g>
+              </g>
+              <g transform="translate(595 87)"><rect x="-86" y="-30" width="172" height="60" rx="9" fill="#141413"/><text id="wide" y="12" font-size="35" fill="#fff8e9">13 cm</text></g>
+              <g transform="translate(362 400) rotate(-90)"><rect x="-86" y="-30" width="172" height="60" rx="9" fill="#141413"/><text id="tall" y="12" font-size="35" fill="#fff8e9">20 cm</text></g>
+            </svg>
+            <div class="units" aria-label="Display unit" role="group">
+              <button type="button" aria-pressed="true">cm</button>
+              <button type="button" aria-pressed="false">in</button>
+            </div>
+            <span class="sr" id="readout" role="status">13 × 20 cm</span>
+          </div>
+          <button id="studio-open" type="button" aria-haspopup="dialog" hidden>
+            <img loading="lazy" width="1800" height="1200" alt="" src="assets/collection/mark-1.webp">
+            <span class="view-mark"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+          </button>
+        </div>
+      </article>
+      <div id="collection" class="collection"></div>
+      <noscript>Enable JavaScript to view the work gallery. 请开启 JavaScript 查看作品。</noscript>
+    </section>
+    <section id="about" class="wrap section" aria-labelledby="question">
+      <div class="eyebrow"><b></b><span data-zh="关于我">About me</span></div>
+      <div class="bio-grid">
+        <h2 id="question"><span data-zh="我怎么把愿望">How do I turn a wish</span><br><span data-zh="做成原型">into a prototype</span><span class="period">?</span></h2>
+        <div class="bio">
+          <p data-zh="我是 Deric Lee，一名产品经理。我做过商品选型和询价页面，也给团队设计过跟进客户、确认图稿和交接任务的工具。">I’m Deric Lee, a product manager. I design websites where buyers can compare products and request quotes. I also build tools for teams to follow up with customers, review artwork and hand off work.</p>
+          <p data-zh="做工厂协作工具时，我用 AI 把销售和工厂两边的页面做成了能点的原型。销售选好图稿后，工厂打开任务，能一眼看出要核对什么吗？">For a factory handoff, I used AI to prototype both sides of the exchange. Once a sales rep selects the artwork, can the person on the factory floor open the task and see exactly what to check?</p>
+        </div>
+      </div>
+      <div class="practice" role="group" aria-label="Examples of my work">
+        <button type="button" data-example="pouch" aria-haspopup="dialog">
+          <img loading="lazy" src="assets/collection/pouch-2.webp" width="1800" height="1200" alt="">
+          <span><strong data-zh="网站与产品设计">Web &amp; product design</strong><span data-zh="让买家选好袋型、尺寸和封口，再带着规格询价。">I kept the buyer’s pouch, size and closure choices together through the quote request.</span></span>
+          <span class="case-link"><span data-zh="包装选型与询价">Pouch Studio</span><svg aria-hidden="true"><use href="#ext"/></svg></span>
+        </button>
+        <button type="button" data-example="factory" aria-haspopup="dialog">
+          <img loading="lazy" src="assets/collection/factory-2.webp" width="1800" height="1200" alt="">
+          <span><strong data-zh="团队协作工具">Tools for teams</strong><span data-zh="把图稿和核对清单放在一起，让接手的人知道该看哪里。">I paired each drawing with a checklist so the next person knows what to review.</span></span>
+          <span class="case-link"><span data-zh="工厂协作">Factory Handoff</span><svg aria-hidden="true"><use href="#ext"/></svg></span>
+        </button>
+        <button type="button" data-example="sunrise" aria-haspopup="dialog">
+          <img loading="lazy" src="assets/collection/sunrise-3.webp" width="1800" height="1200" alt="">
+          <span><strong data-zh="金属设计探索">Medal design</strong><span data-zh="用细金线勾出山脊，再用一段段短线画出水面的倒影。">I traced the ridges in gold and used short strokes to catch the sunlight on the lake.</span></span>
+          <span class="case-link"><span data-zh="山海初升">First Light</span><svg aria-hidden="true"><use href="#ext"/></svg></span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <dialog id="viewer" aria-labelledby="project-title photo-title" aria-describedby="intent photo-caption">
+    <div class="viewer-head">
+      <div><span id="project-title"></span><span class="period">.</span><span class="kind"></span></div>
+      <div class="tools">
+        <button type="button" id="compare" aria-pressed="false" hidden>Compare</button>
+        <button class="circle" type="button" id="magnify" aria-label="Zoom in" aria-pressed="false"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+        <button class="circle" type="button" id="dismiss" aria-label="Close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+    </div>
+    <div class="viewer-main">
+      <div class="zoom-area">
+        <button class="zoom" type="button" aria-label="Zoom in" aria-pressed="false" tabindex="-1">
+          <img alt="" id="photo" width="1800" height="1200" draggable="false">
+        </button>
+        <div class="comparison" hidden>
+          <img src="assets/collection/sunrise-1.webp" alt="" width="1800" height="1200" draggable="false">
+          <div class="divider" aria-hidden="true"><span>↔</span></div>
+          <input type="range" min="0" max="100" value="48" aria-label="Compare relief and final finish">
+        </div>
+      </div>
+    </div>
+    <div class="viewer-foot">
+      <div class="project-note"><p class="intent-label" data-zh="设计思路">Design approach</p><p id="intent"></p></div>
+      <button id="prev" class="circle" type="button" aria-label="Previous image"><svg class="left" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <div aria-live="polite" aria-atomic="true" class="info">
+        <h3><span class="frame-no" id="counter"></span><span id="photo-title"></span></h3>
+        <p id="photo-caption"></p>
+      </div>
+      <button id="next" class="circle" aria-label="Next image" type="button"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="below">
+      <div class="film"></div>
+      <button id="next-project" type="button"><span data-zh="下一件作品">Next project</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <footer class="wrap"><span>© Deric Lee</span><a href="#home"><span data-zh="回到顶部">Back to top</span><svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+</body>
+</html>
