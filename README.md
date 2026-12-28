@@ -1,10 +1,16 @@
 # Hi, I’m Deric Lee.
 
-[Visit my website ↗](https://avenusr06-bot.github.io/)　·　[访问我的中文主页 ↗](https://avenusr06-bot.github.io/?lang=zh)　·　[HTML demo · 在线演示](https://avenusr06-bot.github.io/Deric-Lee-Portfolio.html)
+[Visit my website ↗](https://avenusr06-bot.github.io/)　·　[访问中文主页 ↗](https://avenusr06-bot.github.io/?lang=zh)　·　[HTML demo · 在线演示](https://avenusr06-bot.github.io/Deric-Lee-Portfolio.html)　·　[Offline HTML · 离线版](./Deric-Lee-Portfolio.html)
 
-I’m a product manager who designs websites and builds tools with AI. My favourite projects start with a small question. Why draw the same dimension lines twice just to switch from centimetres to inches? I built a tool that lets you draw them once and export both versions.
+I’m a product manager working across e-commerce and manufacturing. I design websites for buyers ordering custom products and tools for the sales, design and production teams behind each order.
 
-I also design medals. On a much smaller canvas, I use relief, colour and fine gold lines to capture the light on a mountain lake.
+A lot of my projects start with a small wish. *Could we mark the dimensions just once?* I used AI to prototype an editor that turns one set of measurements into two product images. When I check the exports, I look at the numbers and the arrows. The units should change. The arrows should stay put.
+
+### What I work on
+
+- **Product selection.** In [Pouch Studio](./assets/collection/pouch-2.webp), buyers can see the pouch they chose while they pick a size, finish and closure. They can check all three before asking for a quote.
+- **Factory handoffs.** I test the same order from both sides. After a sales rep selects a drawing, can the person on the factory floor open [the task](./assets/collection/factory-2.webp) and tell exactly what to check?
+- **Medal design.** In *First Light*, I used short gold lines to trace a reflection across the lake. They lead the eye from the tiny compass at the bottom to the sun above the ridge.
 
 <p align="center">
   <a href="https://avenusr06-bot.github.io/assets/collection/mark-2.webp"><img src="./assets/collection/mark-2.webp" width="48%" alt="Dimension Studio · One drawing, two units · 一次标注，两套尺寸图"></a>
@@ -15,8 +21,17 @@ I also design medals. On a much smaller canvas, I use relief, colour and fine go
 
 ## 你好，我是 Deric Lee
 
-我是一名产品经理，做网站设计，也用 AI 开发工具。我喜欢从工作里的小麻烦入手。比如，同一张商品图，从厘米换成英寸，为什么要把尺寸线再画一遍？于是我做了一个标注工具，画一次线，就能导出两套图。
+我是一名产品经理，做外贸网站，也为销售、设计和工厂团队做协作工具。我关心一件定制产品从询价到生产的全过程，尤其是交到下一个人手里时，哪些信息最容易漏掉。
 
-我也喜欢设计纪念章。在方寸之间，用浮雕、色彩和细细的金线，留住日出时山间湖面上的那束光。
+我喜欢从一句小小的「愿望」开始。*同一张商品图，尺寸能不能只标一次？* 我用 AI 做了个原型，画一次尺寸线，就能导出厘米和英寸两套图。验收时，我会把两张图并排放大。数值要换算准确，箭头也得稳稳指在同一条边上。
 
-[Offline HTML · 离线版下载](./Deric-Lee-Portfolio.html)　`↓ Download raw file`　点击文件页右上角的下载按钮即可保存。
+### 我在做的事
+
+- **网站与产品设计**　做[包装选型页](./assets/collection/pouch-2.webp)时，我让选中的袋子一直留在买家眼前。选尺寸、表面工艺和封口方式时，随时能对着实物图核对，确认后再询价。
+- **业务与工厂协作**　我会把同一笔订单从两端各走一遍。销售选好图稿后，工厂同事打开[任务页](./assets/collection/factory-2.webp)，能不能一眼看清要做哪件产品、对哪张图、检查哪几处？
+- **金属与徽章设计**　做《山海初升》时，我把湖面上的倒影拆成一段段细金线。顺着这束光，视线就能从底部的小罗盘一路走到山脊上的太阳。
+
+---
+
+[Download the standalone HTML · 下载单文件演示](./Deric-Lee-Portfolio.html)  
+Choose **Download raw file** on the file page. 点击文件页右上角的下载按钮，保存后即可离线浏览。
